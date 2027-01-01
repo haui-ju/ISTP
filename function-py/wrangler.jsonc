@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "function-python",
+  "main": "src/worker.py",
+
+  "compatibility_date": "2025-11-02",
+  "compatibility_flags": ["python_workers", "python_dedicated_snapshot"],
+  "vars": {
+    "MESSAGE": "ENV: IESTP"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "dev": {
+    "inspector_port": 0
+  }
+}

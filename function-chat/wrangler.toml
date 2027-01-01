@@ -1,0 +1,21 @@
+name = "function-chat"
+main = "./src/index.ts"
+compatibility_date = "2024-12-25"
+compatibility_flags = ["nodejs_compat"]
+
+# ACCOUNT ID
+account_id = "7ce88d304e1240ce1e0428c5870732c5"
+
+[vars]
+GATEWAY_SECRET = "BoAV0sZOcg6uyAX1LglyQY3wo9mIOVEI0mTs9w5r2PClZmFoGi"
+
+[observability]
+enabled = false
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "e7734d5906174eaea789991efa60a971"
+localConnectionString = "postgresql://postgres:postgres@localhost:5432/chat-base"
+
+[dev]
+inspector_port = 0

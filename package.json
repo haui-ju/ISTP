@@ -1,0 +1,19 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:gateway": "cd apigateway && wrangler dev --local --port 8787",
+    "dev:function-py": "cd function-py && uv run pywrangler dev --port 8788",
+    "dev:function-chat": "cd function-chat && wrangler dev --local --port 8789",
+    "dev:function-java": "cd function-java && wrangler dev --local --port 8790",
+    "dev:all": "concurrently -n gateway,function-py,chat,java -c auto \"bun dev:gateway\" \"bun dev:function-py\" \"bun dev:function-chat\" \"bun dev:function-java\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "workspaces": [
+    "apigateway",
+    "function-*"
+  ]
+}

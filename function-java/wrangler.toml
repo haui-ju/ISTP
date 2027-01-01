@@ -1,0 +1,20 @@
+name = "function-java"
+main = "src/index.ts"
+compatibility_date = "2025-10-08"
+workers_dev = true
+
+[[containers]]
+class_name = "ContainerJava"
+image = "./Dockerfile"
+max_instances = 10
+
+[[durable_objects.bindings]]
+name = "MY_CONTAINER"
+class_name = "ContainerJava"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ContainerJava"]
+
+[dev]
+inspector_port = 0

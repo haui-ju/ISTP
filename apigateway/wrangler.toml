@@ -1,0 +1,25 @@
+name = "apigateway"
+main = "src/index.ts"
+compatibility_date = "2024-04-05"
+
+# ACCOUNT ID
+account_id = "7ce88d304e1240ce1e0428c5870732c5"
+
+# SERVICES
+[[services]]
+binding = "WORKER_PYTHON"
+service = "function-python"
+
+[[services]]
+binding = "WORKER_CHAT"
+service = "function-chat"
+
+[[services]]
+binding = "WORKER_JAVA"
+service = "function-java"
+
+[vars]
+GATEWAY_SECRET = "BoAV0sZOcg6uyAX1LglyQY3wo9mIOVEI0mTs9w5r2PClZmFoGi"
+
+[dev]
+inspector_port = 0
